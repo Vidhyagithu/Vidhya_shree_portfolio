@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vidhya Shree S - Web Developer, Data Analyst, and Rifle Shooting Champion. MCA student passionate about full stack development and machine learning.">
+    <meta name="keywords" content="Vidhya Shree, Web Developer, Data Analyst, Full Stack Developer, MCA, Portfolio">
+    <meta name="author" content="Vidhya Shree S">
+    <title>Vidhya Shree S | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section id="hero" class="hero">
+        <div class="hero-bg-decoration">
+            <div class="hero-circle hero-circle-1"></div>
+            <div class="hero-circle hero-circle-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="profile-image-container">
+                <img src="profile.jpg" alt="Vidhya Shree S" class="profile-image">
+                <div class="profile-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                </div>
+            </div>
+            <h1 class="hero-title">VIDHYA SHREE S</h1>
+            <p class="hero-subtitle">Web Developer | Data Analyst | Rifle Shooting Champion</p>
+            <div class="hero-badges">
+                <span class="badge badge-outline">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    State Gold Medalist
+                </span>
+                <span class="badge badge-outline">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="m12 8-2 6h4l-2 6"/></svg>
+                    90-100% ML Accuracy
+                </span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <button class="scroll-indicator" onclick="scrollToSection('about')">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Passionate about technology and continuous learning</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">
+                        MCA student passionate about <strong>web development</strong>, 
+                        <strong>full stack projects</strong>, and <strong>data analysis</strong>. 
+                        Skilled in guiding students, completing real-world projects, and achieving measurable results.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-value primary">90%</div>
+                            <div class="stat-label">Process Automation</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value accent">90-100%</div>
+                            <div class="stat-label">ML Model Accuracy</div>
+                        </div>
+                    </div>
+                    <p class="about-text muted">
+                        Looking forward to contributing as a <strong>Web Developer</strong>, 
+                        <strong>Full Stack Developer</strong>, <strong>Data Analyst</strong>, or <strong>Tutor</strong>.
+                    </p>
+                </div>
+                <div class="about-skills">
+                    <h3 class="subsection-title">Soft Skills</h3>
+                    <div class="skills-badges">
+                        <span class="badge">Problem-Solving</span>
+                        <span class="badge">Communication</span>
+                        <span class="badge">Team Collaboration</span>
+                        <span class="badge">Leadership</span>
+                        <span class="badge">Adaptability</span>
+                        <span class="badge">Critical Thinking</span>
+                        <span class="badge">Creativity</span>
+                        <span class="badge">Time Management</span>
+                        <span class="badge">Mentoring</span>
+                    </div>
+                    <div class="languages-section">
+                        <h3 class="subsection-title">Languages</h3>
+                        <div class="languages-list">
+                            <div class="language-item">
+                                <span class="language-dot primary"></span>
+                                Tamil - Native
+                            </div>
+                            <div class="language-item">
+                                <span class="language-dot accent"></span>
+                                English - Fluent
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+                    </div>
+                    <h3 class="skill-title">Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3 class="skill-title">Backend</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">C</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon secondary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+                    </div>
+                    <h3 class="skill-title">Databases</h3>
+                    <div class="skill-tags">
+                        <span class="tag">SQLite</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon tertiary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <h3 class="skill-title">Tools</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Google Colab</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="m12 8-2 6h4l-2 6"/></svg>
+                    </div>
+                    <h3 class="skill-title">Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Cybersecurity</span>
+                        <span class="tag">Data Collection</span>
+                        <span class="tag">Debugging</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-subtitle">Real-world applications I've built</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3 class="project-title">Register Number Generator</h3>
+                    <p class="project-description">Automated register number creation for college staff.</p>
+                    <div class="project-tools">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <div class="project-achievement">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                        Reduced manual work by 90%
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Singer Voice Identification System</h3>
+                    <p class="project-description">Machine learning model for identifying singers using audio features.</p>
+                    <div class="project-tools">
+                        <span class="tag">Python</span>
+                        <span class="tag">Tkinter</span>
+                        <span class="tag">Random Forest</span>
+                    </div>
+                    <div class="project-achievement">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                        Accuracy 90-100%
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">Agayan Gun Collections</h3>
+                    <p class="project-description">E-commerce platform with user & admin modules, product/order management, and mailing system.</p>
+                    <div class="project-tools">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                    <div class="project-achievement">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                        Full E-commerce Solution
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">IRIS - Information Reclamation Intelligence System</h3>
+                    <p class="project-description">Student & staff management system with separate login portals.</p>
+                    <div class="project-tools">
+                        <span class="tag">Python</span>
+                        <span class="tag">Tkinter</span>
+                        <span class="tag">SQLite</span>
+                    </div>
+                    <div class="project-achievement">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                        Complete Management System
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+        <div class="container container-narrow">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-subtitle">Professional journey and growth</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot primary"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">10 Months</span>
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect x="6" y="10" width="12" height="12" rx="2"/></svg>
+                                <h3>Computer Tutor</h3>
+                            </div>
+                            <p class="experience-company">SSL Computer Education</p>
+                            <ul class="experience-list">
+                                <li>Taught MS Office, HTML, CSS, JavaScript, Python, C, SQL</li>
+                                <li>Helped students build confidence in programming fundamentals</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot accent"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">Internship</span>
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect x="6" y="10" width="12" height="12" rx="2"/></svg>
+                                <h3>Data Collection & Deep Learning</h3>
+                            </div>
+                            <p class="experience-company">Silicon Harvest - Driven by Innovation</p>
+                            <ul class="experience-list">
+                                <li>Collected & structured 1,000+ student records for ML training datasets</li>
+                                <li>Gained hands-on experience in data preparation for AI systems</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications</h2>
+                <p class="section-subtitle">Professional credentials and continuous learning</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="certification-icon primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div class="certification-info">
+                        <h3>Python 101 for Data Science</h3>
+                        <p>Cognitive Class</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-icon accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div class="certification-info">
+                        <h3>Python Intermediate</h3>
+                        <p>Sololearn</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-icon primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div class="certification-info">
+                        <h3>MongoDB Basics</h3>
+                        <p>MongoDB</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-icon accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div class="certification-info">
+                        <h3>Cybersecurity Threat Learning</h3>
+                        <p>LinkedIn Learning</p>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-icon primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                    </div>
+                    <div class="certification-info">
+                        <h3>AI Job Simulation</h3>
+                        <p>Cognizant (Forage)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Achievements</h2>
+                <p class="section-subtitle">Accomplishments beyond academics</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-header">
+                        <div class="achievement-icon primary">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                        </div>
+                        <h3>Rifle Shooting</h3>
+                    </div>
+                    <div class="medals-list">
+                        <div class="medal-item">
+                            <div class="medal gold">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                            </div>
+                            <div>
+                                <strong>State Level 2023</strong>
+                                <span>Gold Medalist</span>
+                            </div>
+                        </div>
+                        <div class="medal-item">
+                            <div class="medal silver">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                            </div>
+                            <div>
+                                <strong>State Level 2024</strong>
+                                <span>2 Silver Medals</span>
+                            </div>
+                        </div>
+                        <div class="medal-item">
+                            <div class="medal primary">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+                            </div>
+                            <div>
+                                <strong>National Championship 2024</strong>
+                                <span>Participant</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-header">
+                        <div class="achievement-icon accent">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        </div>
+                        <h3>Paper Presentations</h3>
+                    </div>
+                    <div class="paper-presentation">
+                        <div class="presentation-badge">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                            <strong>2nd Prize</strong>
+                        </div>
+                        <p>M.V. Muthiah Govt. Arts College, Dindigul</p>
+                        <p class="topic">Topic: Neuromorphic Computing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container container-narrow">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">Academic journey and qualifications</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="education-list">
+                <div class="education-card">
+                    <div class="education-icon current">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 6 8-4 8 4"/><path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2"/><path d="M14 22v-4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M18 5v17"/><path d="M6 5v17"/></svg>
+                    </div>
+                    <div class="education-details">
+                        <h3>MCA (Pursuing)</h3>
+                        <p>Sri Meenakshi Govt. Arts College for Women(A), Madurai</p>
+                    </div>
+                    <div class="education-meta">
+                        <span class="year">2026</span>
+                        <span class="badge badge-accent">Pursuing</span>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 6 8-4 8 4"/><path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2"/><path d="M14 22v-4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M18 5v17"/><path d="M6 5v17"/></svg>
+                    </div>
+                    <div class="education-details">
+                        <h3>BCA</h3>
+                        <p>Sri Meenakshi Govt. Arts College for Women(A), Madurai</p>
+                    </div>
+                    <div class="education-meta">
+                        <span class="year">2024</span>
+                        <span class="score">83.3%</span>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 6 8-4 8 4"/><path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2"/><path d="M14 22v-4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M18 5v17"/><path d="M6 5v17"/></svg>
+                    </div>
+                    <div class="education-details">
+                        <h3>HSC</h3>
+                        <p>O.C.P.M Girls Higher Secondary School, Madurai</p>
+                    </div>
+                    <div class="education-meta">
+                        <span class="year">2021</span>
+                        <span class="score">90.83%</span>
+                    </div>
+                </div>
+                <div class="education-card">
+                    <div class="education-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 6 8-4 8 4"/><path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2"/><path d="M14 22v-4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M18 5v17"/><path d="M6 5v17"/></svg>
+                    </div>
+                    <div class="education-details">
+                        <h3>SSLC</h3>
+                        <p>O.C.P.M Girls Higher Secondary School, Madurai</p>
+                    </div>
+                    <div class="education-meta">
+                        <span class="year">2019</span>
+                        <span class="score">88.8%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+        <div class="container container-narrow">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's connect and discuss opportunities</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </div>
+                    <h3>Email</h3>
+                    <a href="mailto:vidhyasaro40@gmail.com">vidhyasaro40@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h3>Phone</h3>
+                    <a href="tel:+919345267485">+91 93452 67485</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon secondary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Madurai, Tamil Nadu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>2025 Vidhya Shree S. Built with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
